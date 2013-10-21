@@ -19,7 +19,7 @@ In this bootcamp, we'll cover:
 Here are the associated slides: LINK TODO
 
 ## Agenda
-1. What is git
+1. [What is git](wiki/What-is-git)
 2. Exercise: Github forking
 3. Git data model and basic commands
 4. Exercise: scavenger hunt
