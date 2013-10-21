@@ -26,4 +26,5 @@ Here are the associated slides: LINK TODO
 5. Exercise: commiting and pushing
 6. Exercise: merge conflicts
 7. Exercise: working with a partner
-8. Git best practices
+8. Exercise: github pull requests
+9. Git best practices
