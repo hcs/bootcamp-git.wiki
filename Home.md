@@ -1,1 +1,29 @@
-Welcome to the bootcamp-git wiki!
+HCS Bootcamp: Git
+=================
+By Kenny Yu
+
+## Prerequisites
+
+In order to start this bootcamp, you must:
+* Setup your environment, using directions from [here](https://github.com/hcs/bootcamp-setup/wiki). In particular, you **must** have a UNIX environment (e.g. Mac OS X, Ubuntu, CS50 Appliance, NOT Windows), and you **must** have `git` installed
+* Create a github account, and fill out this [survey](http://goo.gl/auQMGh)
+* Setup your ssh keys: https://help.github.com/articles/generating-ssh-keys
+
+## Introduction
+
+In this bootcamp, we'll cover:
+* What is source control, what is git, and why do we use git
+* Basic git commands
+* Using git with github
+
+Here are the associated slides: LINK TODO
+
+## Agenda
+1. What is git
+2. Exercise: Github forking
+3. Git data model and basic commands
+4. Exercise: scavenger hunt
+5. Exercise: commiting and pushing
+6. Exercise: merge conflicts
+7. Exercise: working with a partner
+8. Git best practices
