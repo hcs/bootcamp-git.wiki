@@ -60,3 +60,7 @@ Make sure you're on `master` (`git checkout master`). Which commit removed the f
 **ANSWER**
 
     git show c98ac8b
+
+Finish Bootcamp
+===============
+Go back to the [main page](Home).
