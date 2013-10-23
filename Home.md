@@ -16,7 +16,7 @@ In this bootcamp, we'll cover:
 * Basic git commands
 * Using git with github
 
-Here are the associated slides: LINK TODO
+Here are the associated slides: [Slides](http://goo.gl/siE4CQ)
 
 ## Agenda
 1. [What is git](wiki/What-is-git)
