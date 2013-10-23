@@ -13,3 +13,19 @@ Here's a few important terms:
 * **remote** - another repository that your project knows about. As an example, if you `cd bootcamp-git` on your local copy, and then type `git remote -v`, that will list all the remote repositories that your local repository knows about. If you followed our directions, you should have something called `origin` that points to your repository on github. ![remote](https://dl.dropboxusercontent.com/u/24335954/bootcamp-images/remote.png)
 
 * **branch** - a chain of commits associated together into one logical line of development. By default, all repositories start with a branch called `master`. If you are currently on `master` and you make a commit, you've advanced `master` forward by one commit. Engineers typically use a `branch` to keep all the changes for a new feature together, and then when they're ready, merge back into the mainline. As an example, our `bootcamp-git` repository looks like this: ![branches](https://dl.dropboxusercontent.com/u/24335954/bootcamp-images/branches.png) In this example, `origin/master`, `master`, `merge-exercise`, and `origin/merge-exercise` are all branches in our repository. `master` and `merge-exercise` diverged from commit `4b40046 - Adding aliases`. 
+
+Git Environments
+==================
+When you work with git, there are 4 key environments that you should be aware of.
+
+1. **local file system** - files on your local machine and all their modifications. Changes only in your local file system are not yet snapshotted by git.
+2. **staging area** - changes that will be snapshotted the next time you run `git commit`. To add the changes in a file to the staging area, use `git add`.
+3. **local repository** - local history of all the changes to a project. To create a snapshot, use `git commit`, which will take everything from the staging area, and create a commit into your local repository.
+4. **remote repository** - history of all the changes to a project, possibly living on an entirely different machine (e.g. github). To sync your local and remote repositories, use `git push` and `git pull`.
+
+Here's a diagram that summarizes the environments and the commands to move objects between the environments:
+![environments](https://docs.google.com/drawings/d/1teiOY4vOKWXG1WlkZDw2FVSK0kVaV8DtQTlRnX9wZio/pub?w=648&h=491)
+
+Basic git workflow
+==================
+TODO
