@@ -61,3 +61,10 @@ Make sure you're on `master` (`git checkout master`). Which commit removed the f
 
     git show c98ac8b
 
+Solutions
+=========
+Click [here](Exercise-Scavenger-Hunt-Solutions) for solutions.
+
+Finish Bootcamp
+===============
+Go back to the [main page](Home).
