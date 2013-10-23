@@ -24,7 +24,7 @@ Create your own pull request!
 First, let's make a new branch to keep track of our pull request. In `bootcamp-git`:
 
     git checkout master
-    git branch -b pull-request
+    git checkout -b pull-request
     git push origin pull-request
 
 This will create a new branch called `pull-request`, and then push this to a new branch on github called `pull-request`. If you go to the web version of your github repository, you should see it listed under branches at the top.
