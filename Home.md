@@ -22,7 +22,7 @@ Here are the associated slides: [Slides](http://goo.gl/siE4CQ)
 1. [What is git](wiki/What-is-git)
 2. [Exercise: Github forking](wiki/Exercise-Github-forking)
 3. [Git data model and basics](wiki/Git-data-model-and-basics)
-4. Exercise: scavenger hunt
+4. [Exercise: Scavenger Hunt](wiki/Exercise-Scavenger-Hunt), [Solutions](wiki/Exercise-Scavenger-Hunt-Solutions)
 5. Exercise: commiting and pushing
 6. Exercise: merge conflicts
 7. Exercise: working with a partner
