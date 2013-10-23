@@ -21,7 +21,7 @@ Here are the associated slides: [Slides](http://goo.gl/siE4CQ)
 ## Agenda
 1. [What is git](wiki/What-is-git)
 2. [Exercise: Github forking](wiki/Exercise:-Github-forking)
-3. Git data model and basic commands
+3. [Git data model and basics](wiki/Git-data-model-and-basics)
 4. Exercise: scavenger hunt
 5. Exercise: commiting and pushing
 6. Exercise: merge conflicts
