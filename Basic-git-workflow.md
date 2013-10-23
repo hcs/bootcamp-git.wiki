@@ -5,7 +5,7 @@ We'll walkthrough a sample workflow of how to use git.
 ## git status
 You edit some files `foo.c` and `bar.c` in your local directory. When you save these changes, these changes are reflected in your `local file system`, but git has not snapshotted these changes yet. To display a list of files that you have changed:
 
-    `git status`
+    git status
 ![git status](https://dl.dropboxusercontent.com/u/24335954/bootcamp-images/status.png)
 
 ## git diff
