@@ -92,3 +92,19 @@ This command may result in merge conflicts. We'll have an exercise later to reso
     git fetch origin        # fetch new commits from the remote, but don't merge
     git merge origin/master # attempt to merge the origin/master branch with the current branch
 
+Recap
+=====
+
+1. `git branch` What branch am I on? Typically `master`.
+2. Make changes to files
+3. `git status` What files have changed?
+4. `git diff` What are my changes?
+5. `git add FILE` Prepare a file to be committed by adding a file to the staging area
+6. `git reset FILE` If you want to remove a file from the staging area
+7. `git diff --staged` What changes will be committed?
+8. `git commit -m "commit message"` Snapshot these changes into history. Use `git commit --amend` to edit an existing commit that you have not pushed yet.
+9. `git log` View history. More useful: `git log --graph --oneline --branches --all --decorate`. We'll show you how to setup an alias for this long command in a bit.
+10. Repeat 2-9 several times, making several commits.
+11. `git pull origin master` Fetch any changes from the `master` branch on the `origin` remote repository, and merge them with the commits on my local branch.
+12. Fix any merge conflicts.
+13. `git push origin master` Push all my local commits from my current branch to the `master` branch on the `origin` remote repository.
