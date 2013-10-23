@@ -10,7 +10,7 @@ What is a pull request?
 =======================
 Whenever you fork a repository on github, you can make changes to your repository and the request that the author of the original repository **merge** your work back into the original repository. You want the author to **pull** from your fork of their repository, and these requests are called **pull requests**. These are unique to github.
 
-Github provides great features for commenting on a pull request, code reviewing a pull request, and summarizing the commits and changes. As an example of what you can do with a pull request, see [my example pull request](https://github.com/hcs/bootcamp-git/pull/1). 
+Github provides great features for commenting on a pull request, code reviewing a pull request, and summarizing the commits and changes. As an example of what you can do with a pull request, see [my example pull request](https://github.com/hcs/bootcamp-git/pull/2). 
 
 Commenting:
 ![commenting](https://dl.dropboxusercontent.com/u/24335954/bootcamp-images/my_pull_request.png)
