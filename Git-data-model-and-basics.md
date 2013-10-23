@@ -108,3 +108,7 @@ Recap
 11. `git pull origin master` Fetch any changes from the `master` branch on the `origin` remote repository, and merge them with the commits on my local branch.
 12. Fix any merge conflicts.
 13. `git push origin master` Push all my local commits from my current branch to the `master` branch on the `origin` remote repository.
+
+Finish Bootcamp
+===============
+Go back to the [main page](Home).
