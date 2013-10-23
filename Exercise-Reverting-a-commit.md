@@ -1,8 +1,8 @@
 Prerequisites
 =============
-* Make sure you've done our [Github forking exercise]()
-* Make sure you've done our [Committing and pushing exercise]()
-* Make sure you've done our [Resolving merge conflicts exercise]()
+* Make sure you've done our [Github forking exercise](Exercise-Github-forking)
+* Make sure you've done our [Committing and pushing exercise](Exercise-Committing-and-Pushing)
+* Make sure you've done our [Resolving merge conflicts exercise](Exercise-Resolving-Merge-Conflicts)
 
 Exercise
 ========
