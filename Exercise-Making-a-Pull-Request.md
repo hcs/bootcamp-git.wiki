@@ -54,3 +54,11 @@ You can leave comments, leave in-line notes on your code, and more!
 
 ## Find a partner
 Find a partner, and send each other links to your pull requests. Have fun commenting!
+
+Note about future bootcamps
+===========================
+In the future, we may have you work on code for assignments. We'll use pull requests so that we can give you code reviews and give you feedback.
+
+Finish Bootcamp
+===============
+Go back to the [main page](Home).
