@@ -17,6 +17,8 @@ This will add the useful alias `git lg` to visualize your git history:
 
 ![lg](https://dl.dropboxusercontent.com/u/24335954/bootcamp-images/branches.png)
 
+**NOTE:** If you're wondering what the `git config --global` is, all it does is edit your global git configuration file, located in `~/.gitconfig`. You can edit this file directly instead of running the `git config --global` command.
+
 Scavenger Hunt
 ==============
 Make sure you've already done the [Github forking exercise](Exercise-Github-forking) before doing this. Once you have the `bootcamp-git` directory on your computer, `cd bootcamp-git`. 
