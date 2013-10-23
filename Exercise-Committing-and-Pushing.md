@@ -31,3 +31,7 @@ and the `Added my own dogs` commit adds new dog types to the bottom of `dog.c`.
     git push origin master
 
 You may find the `git commit --amend` command useful to edit an existing commit (in case you mess up). 
+
+Finish Bootcamp
+===============
+Go back to the [main page](Home).
