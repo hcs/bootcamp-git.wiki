@@ -26,4 +26,4 @@ Here are the associated slides: [Slides](http://goo.gl/siE4CQ)
 5. [Exercise: Commiting and Pushing](wiki/Exercise-Committing-and-Pushing)
 6. [Exercise: Resolving Merge Conflicts](wiki/Exercise-Resolving-Merge-Conflicts)
 7. [Exercise: Making a Pull Request](wiki/Exercise-Making-a-Pull-Request)
-8. Git best practices
+8. [Git best practices](wiki/Git-best-practices)
