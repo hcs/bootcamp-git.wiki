@@ -21,7 +21,7 @@ Here are the associated slides: [Slides](http://goo.gl/siE4CQ)
 ## Agenda
 1. [What is git](wiki/What-is-git)
 2. [Exercise: Github forking](wiki/Exercise-Github-forking)
-3. [Git data model and basics](wiki/Git-data-model)
+3. [Git data model](wiki/Git-data-model)
 4. [Basic git workflow](wiki/Basic-git-workflow)
 5. [Exercise: Scavenger Hunt](wiki/Exercise-Scavenger-Hunt), [Solutions](wiki/Exercise-Scavenger-Hunt-Solutions)
 6. [Exercise: Committing and Pushing](wiki/Exercise-Committing-and-Pushing)
