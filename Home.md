@@ -24,7 +24,7 @@ Here are the associated slides: [Slides](http://goo.gl/siE4CQ)
 3. [Git data model and basics](wiki/Git-data-model-and-basics)
 4. [Exercise: Scavenger Hunt](wiki/Exercise-Scavenger-Hunt), [Solutions](wiki/Exercise-Scavenger-Hunt-Solutions)
 5. [Exercise: Commiting and Pushing](wiki/Exercise-Committing-and-Pushing)
-6. Exercise: merge conflicts
+6. [Exercise: Resolving Merge Conflicts](wiki/Exercise-Resolving-Merge-Conflicts)
 7. Exercise: working with a partner
 8. Exercise: github pull requests
 9. Git best practices
