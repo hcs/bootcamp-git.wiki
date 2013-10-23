@@ -19,6 +19,8 @@ This will add the useful alias `git lg` to visualize your git history:
 
 Scavenger Hunt
 ==============
+Make sure you've already done the [Github forking exercise](Exercise:-Github-forking) before doing this. Once you have the `bootcamp-git` directory on your computer, `cd bootcamp-git`. 
+
 You may find these commands useful for this exercise (note that commits are identified by the hashes when you type `git lg`, e.g. `032fdc36`)
 
 * `git log` and `git lg` (setup the alias above)
