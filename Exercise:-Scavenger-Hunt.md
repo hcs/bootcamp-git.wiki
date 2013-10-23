@@ -19,7 +19,7 @@ This will add the useful alias `git lg` to visualize your git history:
 
 Scavenger Hunt
 ==============
-You may find these commands useful for this exercise (note that commits are identified by the hashes when you type `git lg`, e.g. 032fdc36)
+You may find these commands useful for this exercise (note that commits are identified by the hashes when you type `git lg`, e.g. `032fdc36`)
 
 * `git log` and `git lg` (setup the alias above)
 * `git diff COMMIT1 COMMIT2` see all the changes between commits COMMIT1 and COMMIT2
@@ -31,7 +31,7 @@ You may find these commands useful for this exercise (note that commits are iden
 For these exercises, please record the commands that you ran to see the answer, and also record the answer.
 
 ## Question 1
-What files existed as of commit 4b40046 (Adding aliases)? Hint: use the checkout command.
+What files existed as of commit `4b40046 (Adding aliases)`? Hint: use the checkout command.
 
 **ANSWER**
 
