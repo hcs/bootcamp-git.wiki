@@ -9,3 +9,7 @@ Git is an example of **source control software**. It allows you to keep track of
 What is github
 ==============
 Github is an example of a cloud service that allows you to host git repositories online, and it provides services for viewing code, commits, forking, and merging between different repositories. There are other organizations that provide a similar set of services, e.g. [Bitbucket](https://bitbucket.org/), [code.seas](https://code.seas.harvard.edu/), or your can even host your own git server!
+
+Finish Bootcamp
+===============
+Go back to the [main page](Home).
