@@ -46,7 +46,7 @@ Click edit, and provide these options:
 
 ![pull request options](https://dl.dropboxusercontent.com/u/24335954/bootcamp-images/base_fork.png)
 
-Then hit OK, and you've created your first pull request! In the "assign to" box, **assign the pull request to me (Kenny)**. 
+Then hit OK, and you've created your first pull request!
 
 ## Comment on your pull request
 You can leave comments, leave in-line notes on your code, and more!
