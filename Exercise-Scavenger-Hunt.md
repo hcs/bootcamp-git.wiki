@@ -15,7 +15,7 @@ Finally, to add a very useful alias to visualize your git history:
 
 This will add the useful alias `git lg` to visualize your git history:
 
-![lg](https://www.dropbox.com/s/0o45lj2kv1e8b85/branches.png)
+![lg](https://imgur.com/a/YlunYM2)
 
 **NOTE:** If you're wondering what the `git config --global` is, all it does is edit your global git configuration file, located in `~/.gitconfig`. You can edit this file directly instead of running the `git config --global` command.
 
