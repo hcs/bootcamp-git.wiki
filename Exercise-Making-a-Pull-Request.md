@@ -13,10 +13,7 @@ Whenever you fork a repository on github, you can make changes to your repositor
 Github provides great features for commenting on a pull request, code reviewing a pull request, and summarizing the commits and changes. As an example of what you can do with a pull request, see [my example pull request](https://github.com/hcs/bootcamp-git/pull/2). 
 
 Commenting:
-![commenting](https://dl.dropboxusercontent.com/u/24335954/bootcamp-images/my_pull_request.png)
-
-Code Reviewing:
-![code review](https://dl.dropboxusercontent.com/u/24335954/bootcamp-images/code_review.png)
+![commenting](https://i.imgur.com/TxmbTBc.png)
 
 Create your own pull request!
 =============================
