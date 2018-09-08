@@ -15,7 +15,7 @@ Finally, to add a very useful alias to visualize your git history:
 
 This will add the useful alias `git lg` to visualize your git history:
 
-![lg](https://dl.dropboxusercontent.com/u/24335954/bootcamp-images/branches.png)
+![lg](https://i.imgur.com/vqfCEN6.png)
 
 Scavenger Hunt
 ==============
