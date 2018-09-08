@@ -6,7 +6,7 @@ Exercise
 ========
 Make your commit history look like this:
 
-![exercise](https://dl.dropboxusercontent.com/u/24335954/bootcamp-images/exercise_commit.png)
+![exercise](https://i.imgur.com/zdfihzP.png)
 
 where the `Added cheese` commit adds a file called `cheese.c` with these contents:
 
