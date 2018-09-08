@@ -13,21 +13,21 @@ To simulate a merge conflict as if you were working with a partner, we have alre
 
 You should see the following output:
 
-![merge-conflict](https://dl.dropboxusercontent.com/u/24335954/bootcamp-images/merge_conflict.png)
+![merge-conflict](https://i.imgur.com/PFSdCRw.png)
 
 Run `git status` to see what files need to be merged:
 
-![merge-status](https://dl.dropboxusercontent.com/u/24335954/bootcamp-images/merge_status.png)
+![merge-status](https://i.imgur.com/Yi8OJOI.png)
 
 Open up the conflicting file `dog.c` in a text editor. You should see a bunch of weird markers like `>>>`, `===`, and `<<<`.
 
-![merge-markers](https://dl.dropboxusercontent.com/u/24335954/bootcamp-images/merge_markers.png)
+![merge-markers](https://i.imgur.com/ednsE7o.png)
 
 Everything between the `<<<<< HEAD` and `=====` are YOUR local changes. Everything between the `====` and `>>>> origin/merge-exercise` are the REMOTE's changes (e.g. your partner's). 
 
 To fix a merge conflict, simply edit the file until it looks the way you want it to. This means removing all the `>>>`, `===`, and `<<<` markers, and then save the file. This is how I resolved my conflict, but you may resolve yours differently.
 
-![merge-resolved](https://dl.dropboxusercontent.com/u/24335954/bootcamp-images/merge_resolved.png)
+![merge-resolved](https://i.imgur.com/EfsXeVs.png)
 
 Once you've edited and saved the file:
 
@@ -36,7 +36,7 @@ Once you've edited and saved the file:
 
 TADA! You're done! Take a look at your git history now: `git lg`
 
-![merge-history](https://dl.dropboxusercontent.com/u/24335954/bootcamp-images/merge_history.png)
+![merge-history](https://i.imgur.com/gcVK05f.png)
 
 You'll noticed that the two separate branches have now merged together with your `merged my dogs` commit. Now push your commits to github and you're done with the exercise!
 
