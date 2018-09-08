@@ -15,7 +15,7 @@ Finally, to add a very useful alias to visualize your git history:
 
 This will add the useful alias `git lg` to visualize your git history:
 
-![lg](https://i.imgur.com/vqfCEN6.png)
+![lg](https://i.imgur.com/dSWUrwP.png)
 
 Scavenger Hunt
 ==============
