@@ -30,7 +30,7 @@ This will create a new branch called `pull-request`, and then push this to a new
 ## Create a pull request
 In your own github repository, click "Pull Requests" on the right.
 
-![pull request button](https://dl.dropboxusercontent.com/u/24335954/bootcamp-images/pull_request_button.png)
+![pull request button](https://i.imgur.com/Wa76AxL.png)
 
 Now click "New Pull Request".
 
@@ -41,9 +41,9 @@ Click edit, and provide these options:
 * For `base fork`, choose `hcs/bootcamp-git` and `base`:`master`
 * For `head fork`, choose `YOUR-USERNAME/bootcamp-git` and `compare`:`pull-request`
 
-![pull request options](https://dl.dropboxusercontent.com/u/24335954/bootcamp-images/base_fork.png)
+![pull request options](https://i.imgur.com/YeDrrDs.png)
 
-Then hit OK, and you've created your first pull request!
+Then hit "Create pull request", and you've created your first pull request!
 
 ## Comment on your pull request
 You can leave comments, leave in-line notes on your code, and more!
