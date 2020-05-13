@@ -24,7 +24,7 @@ To view the changes in the staging area, use `git diff --staged`. Use this to ac
 ## git commit
 Next, let's take a snapshot of these changes and save it into our history.
 
-    git commit -m "COMMIT MESSAGE
+    git commit -m "COMMIT MESSAGE"
 
 ![git commit](https://dl.dropboxusercontent.com/u/24335954/bootcamp-images/commit.png)
 
